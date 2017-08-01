@@ -28,8 +28,8 @@ PAT stands for Pangea Arbitration Token. It’s an ERC20 (standard Ethereum toke
 
 **Where can I read more about the Pangea Jurisdiction and the PAT token?**
 
-* Have a look at our Pangea 2017 Whitepaper here.
-* And our Constitution here
+* Have a look at our Pangea 2017 [Whitepaper](https://docs.google.com/document/d/1lnbUKaCzy1F3yrI73bMoIOAqK9h5mwtwuA_1z9G2Cqg/edit).
+* And our [Constitution](https://github.com/Bit-Nation/BITNATION-Constitution)
 
 **How can I participate in Bitnation?**
 
