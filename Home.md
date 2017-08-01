@@ -83,7 +83,7 @@ If governments attack any of the core contributors, we have mechanisms in place 
 
 No, we want to abolish the need for passports, forever. There’s however a pseudo-anonymous ID system on Pangea, which we think is significantly more valuable, because it allows you to be self-sovereign.
 
-What plans does bitnation have to deal with security bugs? DDOS? Loss of keys? Password recovery? Spam? Etc
+**What plans does bitnation have to deal with security bugs? DDOS? Loss of keys? Password recovery? Spam? Etc**
 
 The main threat currently is flaws in our Smart Contract Solidity code. To that end we’re using a highly reputable third party code audit firm, ABDK consultants, to audit all of our code.
 
