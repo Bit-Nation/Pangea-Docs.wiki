@@ -33,9 +33,9 @@ PAT stands for Pangea Arbitration Token. It’s an ERC20 (standard Ethereum toke
 
 **How can I participate in Bitnation?**
 
-**Join our community on Slack here.**
-**Participate in tasks on Trello here.**
-**Contribute to our code on Git.**
+* **Join our community on Slack here.**
+* **Participate in tasks on Trello here.**
+* **Contribute to our code on Git.**
 
 The first function on the Pangea Alpha is the be the ability to ‘create your own nation’.
 
