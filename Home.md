@@ -4,7 +4,7 @@ Welcome to the BITNATION and Pangea FAQ and wiki!
 
 **What is the goal of BITNATION?**
 
-Bitnation is building the Internet of Sovereignty. Our goal is to create a world of choices for governance service providers, that increases individual autonomy, liberty and privacy. We intend to achieve that aim through our Pangea Jurisdiction software.  We aim to shift sovereignty decisively from the state back to the citizen, through competing with Nation States head-on, competing with their core Jurisdictional service, and offering a cheaper, more user friendly and secure alternative.
+Bitnation is building the _Internet of Sovereignty_. Our goal is to create a world of choices for governance service providers, that increases individual autonomy, liberty and privacy. We intend to achieve that aim through our Pangea Jurisdiction software.  We aim to shift sovereignty decisively from the state back to the citizen, through competing with Nation States head-on, competing with their core Jurisdictional service, and offering a cheaper, more user friendly and secure alternative.
 
 **What is the relationship between BITNATION and Pangea?**
 
@@ -33,9 +33,9 @@ PAT stands for Pangea Arbitration Token. It’s an ERC20 (standard Ethereum toke
 
 **How can I participate in Bitnation?**
 
-* **Join our community on Slack here.**
-* **Participate in tasks on Trello here.**
-* **Contribute to our code on Git.**
+* Join our community on [Slack](https://bitn.slack.com).
+* Participate in tasks on [Trello](https://trello.com/b/rb43zuUn/bitnation-dev).
+* Contribute to our code on [GitHub](https://github.com/Bit-Nation).
 
 The first function on the Pangea Alpha is the be the ability to ‘create your own nation’.
 
