@@ -43,6 +43,8 @@ The first function on the Pangea Alpha is the be the ability to ‘create your o
 
 That’s unlikely in the short term, until BITNATION gains significant market adoption and it becomes the norm. However, rather than allowing you to travel, the Pangea Jurisdiction will bring the governance choices to your home (in your phone!), regardless of what country you’re born in, where you live, or what passport you hold. However the current ID is compatible with EU ID regulations and can and has been used to enable stateless people access private services.
 
+There are many individuals, who are working as BITNATION citizens, ambassadors, and nations, to gain mass adoption of BITNATION IDs as well as documentation of property such as sailboats and automobiles.
+
 **What services does/will bitnation provide?**
 
 The main focus is, as outlined in the Pangea Whitepaper:
